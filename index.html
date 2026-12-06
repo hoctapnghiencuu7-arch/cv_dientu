@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV điện tử cá nhân của Nguyễn Nhật Bảo Lâm (Bao Lam) — Sinh viên năm 2 Khoa Công nghệ thông tin, Đại học Lạc Hồng. Tìm kiếm cơ hội thực tập CNTT.">
+  <meta name="author" content="Nguyễn Nhật Bảo Lâm">
+  <title>Nguyễn Nhật Bảo Lâm (Bao Lam) — Portfolio &amp; CV</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">Chuyển tới nội dung chính</a>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Bao Lam Home">
+        <span class="brand__mark" aria-hidden="true">BL</span>
+        <span class="brand__text">
+          <span class="brand__name">Bao Lam</span>
+          <span class="brand__sub" data-i18n="brand.subtitle">IT Portfolio</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active" data-section="home" data-i18n="nav.home">Trang chủ</a></li>
+          <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">Giới thiệu</a></li>
+          <li><a href="#portfolio" class="nav-link" data-section="portfolio" data-i18n="nav.portfolio">Dự án</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Kỹ năng</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#"
+          id="standalone-header-link"
+          class="btn-standalone is-hidden"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n-attr="title:embed.openStandaloneTitle,aria-label:embed.openStandaloneTitle"
+          title="Mở website độc lập trong tab mới"
+          aria-label="Mở website độc lập trong tab mới"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+          <span data-i18n="embed.openStandaloneShort">Mở bản độc lập</span>
+        </a>
+
+        <div class="lang-switch" role="group" aria-label="Chuyển đổi ngôn ngữ">
+          <button type="button" class="lang-btn is-active" data-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          data-i18n-attr="aria-label:a11y.openMenu"
+          aria-label="Mở menu điều hướng"
+        >
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu__inner">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link is-active" data-section="home" data-i18n="nav.home">Trang chủ</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about" data-i18n="nav.about">Giới thiệu</a></li>
+          <li><a href="#portfolio" class="mobile-nav-link" data-section="portfolio" data-i18n="nav.portfolio">Dự án</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills" data-i18n="nav.skills">Kỹ năng</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact" data-i18n="nav.contact">Liên hệ</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HOME / HERO -->
+    <section id="home" class="section hero-section" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span data-i18n="hero.status">Tìm kiếm cơ hội thực tập CNTT</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Nguyễn Nhật Bảo Lâm
+            <span class="hero-title__alias">(Bao Lam)</span>
+          </h1>
+
+          <p class="hero-role" data-i18n="hero.role">
+            Sinh viên năm 2 · Khoa Công nghệ thông tin · Đại học Lạc Hồng
+          </p>
+
+          <p class="hero-summary" data-i18n="hero.summary">
+            Yêu thích phát triển phần mềm và xây dựng sản phẩm thực tế với Python, Tkinter, WordPress, PHP và MySQL. Đang hướng tới vị trí thực tập sinh CNTT để học hỏi quy trình làm việc chuyên nghiệp và đóng góp vào các dự án thực tiễn.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#portfolio" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">Xem 3 dự án tiêu biểu</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">
+              Thông tin liên hệ
+            </a>
+          </div>
+
+          <ul class="hero-meta" aria-label="Thông tin nhanh">
+            <li class="hero-meta__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span data-i18n="hero.metaLocation">Đồng Nai, Việt Nam</span>
+            </li>
+            <li class="hero-meta__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span data-i18n="hero.metaEducation">ĐH Lạc Hồng (Năm 2)</span>
+            </li>
+            <li class="hero-meta__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+              <span data-i18n="hero.metaEnglish">Tiếng Anh cơ bản</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="portrait-frame">
+            <div class="portrait-frame__media">
+              <img
+                src="assets/images/portrait.jpg"
+                alt="Ảnh chân dung Nguyễn Nhật Bảo Lâm"
+                data-i18n-attr="alt:hero.portraitAlt"
+                width="480"
+                height="600"
+                loading="eager"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="portrait-frame__caption">
+              <span class="portrait-frame__name">Nguyễn Nhật Bảo Lâm</span>
+              <span class="portrait-frame__tag" data-i18n="hero.portraitCaption">Sinh viên CNTT · ĐH Lạc Hồng</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section id="about" class="section section--tinted" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="about.eyebrow">01 · Hồ sơ cá nhân</span>
+          <h2 id="about-title" class="section-title" data-i18n="about.title">Giới thiệu &amp; Định hướng</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <div class="prose-block">
+              <h3 class="subsection-title" data-i18n="about.bioHeading">Tổng quan</h3>
+              <p data-i18n="about.bioParagraph1">
+                Tôi là Nguyễn Nhật Bảo Lâm (Bao Lam), hiện là sinh viên năm 2 Khoa Công nghệ thông tin tại Trường Đại học Lạc Hồng, sinh sống và học tập tại Đồng Nai, Việt Nam.
+              </p>
+              <p data-i18n="about.bioParagraph2">
+                Trong quá trình học tập, tôi tập trung thực hành thông qua các đồ án môn học cụ thể: từ lập trình ứng dụng desktop bằng Python/Tkinter, phát triển website thương mại điện tử với WordPress, PHP, MySQL đến xây dựng mô hình thực nghiệm hệ thống chiếu sáng IoT sử dụng cảm biến.
+              </p>
+            </div>
+
+            <div class="prose-block">
+              <h3 class="subsection-title" data-i18n="about.goalHeading">Định hướng nghề nghiệp</h3>
+              <p data-i18n="about.goalParagraph">
+                Mục tiêu ngắn hạn của tôi là tìm kiếm cơ hội thực tập CNTT phù hợp để củng cố nền tảng lập trình, tiếp xúc với quy trình phát triển phần mềm trong doanh nghiệp và rèn luyện kỹ năng làm việc nhóm.
+              </p>
+            </div>
+          </div>
+
+          <aside class="factsheet-card reveal" aria-labelledby="factsheet-heading">
+            <h3 id="factsheet-heading" class="factsheet-card__title" data-i18n="about.factsTitle">Thông tin học vấn &amp; cá nhân</h3>
+            <dl class="facts-list">
+              <div class="facts-row">
+                <dt data-i18n="about.factNameLabel">Họ và tên</dt>
+                <dd>Nguyễn Nhật Bảo Lâm (Bao Lam)</dd>
+              </div>
+              <div class="facts-row">
+                <dt data-i18n="about.factSchoolLabel">Trường học</dt>
+                <dd data-i18n="about.factSchoolValue">Đại học Lạc Hồng (Lac Hong University)</dd>
+              </div>
+              <div class="facts-row">
+                <dt data-i18n="about.factMajorLabel">Chuyên ngành</dt>
+                <dd data-i18n="about.factMajorValue">Công nghệ thông tin · Sinh viên năm 2</dd>
+              </div>
+              <div class="facts-row">
+                <dt data-i18n="about.factLocationLabel">Khu vực</dt>
+                <dd data-i18n="about.factLocationValue">Đồng Nai, Việt Nam</dd>
+              </div>
+              <div class="facts-row">
+                <dt data-i18n="about.factEnglishLabel">Ngoại ngữ</dt>
+                <dd data-i18n="about.factEnglishValue">Tiếng Anh cơ bản</dd>
+              </div>
+              <div class="facts-row">
+                <dt data-i18n="about.factGoalLabel">Mục tiêu</dt>
+                <dd data-i18n="about.factGoalValue">Tìm kiếm cơ hội thực tập CNTT</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PORTFOLIO -->
+    <section id="portfolio" class="section" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="portfolio.eyebrow">02 · Dự án thực tế</span>
+          <h2 id="portfolio-title" class="section-title" data-i18n="portfolio.title">Dự án đã thực hiện</h2>
+          <p class="section-lead" data-i18n="portfolio.lead">
+            Mỗi dự án dưới đây đi kèm hình ảnh hoặc video minh chứng thực tế từ quá trình học tập và thực hành. Nhấn “Xem chi tiết” để xem nguyên lý, quy trình và tài liệu minh chứng.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: IoT -->
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <video
+                class="project-video-thumb"
+                src="assets/videos/iot-adaptive-lighting.mp4#t=28"
+                muted
+                playsinline
+                preload="metadata"
+                aria-label="Video minh chứng mô hình hệ thống chiếu sáng công cộng thích ứng"
+                data-i18n-attr="aria-label:projects.iot.mediaAlt"
+              ></video>
+              <span class="media-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <span data-i18n="portfolio.videoBadge">Video minh chứng</span>
+              </span>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__category" data-i18n="projects.iot.category">IoT &amp; Cảm biến</span>
+              <h3 class="project-card__title" data-i18n="projects.iot.title">Hệ thống chiếu sáng công cộng thích ứng</h3>
+              <p class="project-card__desc" data-i18n="projects.iot.shortDesc">
+                Mô hình thực nghiệm tự động bật/tắt đèn LED bằng cảm biến chuyển động PIR kết hợp cảm biến ánh sáng nhằm tiết kiệm năng lượng khi đủ sáng.
+              </p>
+              <ul class="tech-tags" aria-label="Công nghệ sử dụng">
+                <li>IoT</li>
+                <li data-i18n="projects.iot.tagPir">Cảm biến PIR</li>
+                <li data-i18n="projects.iot.tagLight">Cảm biến ánh sáng</li>
+                <li>LED</li>
+              </ul>
+              <div class="project-card__footer">
+                <button type="button" class="btn btn-detail" data-project="iot">
+                  <span data-i18n="portfolio.viewDetails">Xem chi tiết</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Python / Tkinter -->
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <video
+                class="project-video-thumb"
+                src="assets/videos/treasure-hunt-demo.mp4#t=1"
+                muted
+                playsinline
+                preload="metadata"
+                aria-label="Video demo trò chơi Treasure Hunt 10x10 bằng Python Tkinter"
+                data-i18n-attr="aria-label:projects.python.mediaAlt"
+              ></video>
+              <span class="media-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <span data-i18n="portfolio.videoCodeBadge">Video + Mã nguồn</span>
+              </span>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__category" data-i18n="projects.python.category">Python · Ứng dụng Desktop</span>
+              <h3 class="project-card__title" data-i18n="projects.python.title">Trò chơi tìm kho báu &amp; tránh mìn (10×10)</h3>
+              <p class="project-card__desc" data-i18n="projects.python.shortDesc">
+                Game lưới 10×10 với 15 ô mìn viết bằng Python/Tkinter, dùng thuật toán Random Walk tạo đường đi an toàn tới kho báu và hỗ trợ chơi lại.
+              </p>
+              <ul class="tech-tags" aria-label="Công nghệ sử dụng">
+                <li>Python</li>
+                <li>Tkinter</li>
+                <li>Random Walk</li>
+              </ul>
+              <div class="project-card__footer">
+                <button type="button" class="btn btn-detail" data-project="python">
+                  <span data-i18n="portfolio.viewDetails">Xem chi tiết</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: WordPress / PHP / MySQL -->
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="assets/images/web-home.jpg"
+                alt="Ảnh chụp trang chủ website bán điện thoại dienthoaimoi.shop"
+                data-i18n-attr="alt:projects.web.mediaAlt"
+                width="1440"
+                height="810"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="media-badge media-badge--photo">
+                <span data-i18n="portfolio.galleryBadge">3 ảnh chụp thực tế</span>
+              </span>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__category" data-i18n="projects.web.category">Web Development · E-Commerce</span>
+              <h3 class="project-card__title" data-i18n="projects.web.title">Website bán điện thoại (dienthoaimoi)</h3>
+              <p class="project-card__desc" data-i18n="projects.web.shortDesc">
+                Website thương mại điện tử xây dựng bằng WordPress, PHP và MySQL với danh mục phân cấp theo hãng, tìm kiếm, chọn biến thể sản phẩm và giỏ hàng.
+              </p>
+              <ul class="tech-tags" aria-label="Công nghệ sử dụng">
+                <li>WordPress</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-card__footer">
+                <button type="button" class="btn btn-detail" data-project="web">
+                  <span data-i18n="portfolio.viewDetails">Xem chi tiết</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS -->
+    <section id="skills" class="section section--tinted" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">03 · Năng lực kỹ thuật</span>
+          <h2 id="skills-title" class="section-title" data-i18n="skills.title">Kỹ năng đã thực hành</h2>
+          <p class="section-lead" data-i18n="skills.lead">
+            Các công nghệ và ngôn ngữ đã trực tiếp áp dụng vào bài tập lớn và đồ án môn học.
+          </p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skill-group reveal">
+            <div class="skill-group__header">
+              <span class="skill-group__index">01</span>
+              <div>
+                <h3 class="skill-group__title" data-i18n="skills.groupProgrammingTitle">Lập trình &amp; Giao diện Desktop</h3>
+                <p class="skill-group__subtitle" data-i18n="skills.groupProgrammingSub">Tư duy thuật toán và phát triển ứng dụng Python</p>
+              </div>
+            </div>
+            <ul class="skill-items">
+              <li class="skill-item">
+                <div class="skill-item__head">
+                  <span class="skill-item__name">Python</span>
+                  <span class="skill-item__context" data-i18n="skills.pythonTag">Ngôn ngữ lập trình</span>
+                </div>
+                <p class="skill-item__desc" data-i18n="skills.pythonDesc">
+                  Viết logic trò chơi lưới 10×10, xử lý trạng thái bàn chơi, sinh vị trí mìn ngẫu nhiên và thuật toán Random Walk đảm bảo đường đi hợp lệ.
+                </p>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__head">
+                  <span class="skill-item__name">Tkinter</span>
+                  <span class="skill-item__context" data-i18n="skills.tkinterTag">Thư viện GUI</span>
+                </div>
+                <p class="skill-item__desc" data-i18n="skills.tkinterDesc">
+                  Xây dựng giao diện lưới ô vuông trực quan, bắt sự kiện di chuyển nhân vật, cập nhật ô trạng thái và hộp thoại thông báo thắng/thua để chơi lại.
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group__header">
+              <span class="skill-group__index">02</span>
+              <div>
+                <h3 class="skill-group__title" data-i18n="skills.groupWebTitle">Phát triển Web &amp; Cơ sở dữ liệu</h3>
+                <p class="skill-group__subtitle" data-i18n="skills.groupWebSub">Xây dựng và vận hành website bán hàng</p>
+              </div>
+            </div>
+            <ul class="skill-items">
+              <li class="skill-item">
+                <div class="skill-item__head">
+                  <span class="skill-item__name">WordPress</span>
+                  <span class="skill-item__context" data-i18n="skills.wpTag">CMS &amp; Thương mại điện tử</span>
+                </div>
+                <p class="skill-item__desc" data-i18n="skills.wpDesc">
+                  Thiết lập cấu trúc trang bán điện thoại (dienthoaimoi), tổ chức menu danh mục đa cấp, trang chi tiết sản phẩm biến thể và giỏ hàng.
+                </p>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__head">
+                  <span class="skill-item__name">PHP</span>
+                  <span class="skill-item__context" data-i18n="skills.phpTag">Xử lý phía máy chủ</span>
+                </div>
+                <p class="skill-item__desc" data-i18n="skills.phpDesc">
+                  Nền tảng vận hành phía backend cho hệ thống WordPress, tùy chỉnh hiển thị dữ liệu sản phẩm và các trang chức năng web.
+                </p>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__head">
+                  <span class="skill-item__name">MySQL</span>
+                  <span class="skill-item__context" data-i18n="skills.mysqlTag">Cơ sở dữ liệu quan hệ</span>
+                </div>
+                <p class="skill-item__desc" data-i18n="skills.mysqlDesc">
+                  Lưu trữ và quản lý dữ liệu danh mục, sản phẩm, thuộc tính biến thể (dung lượng, màu sắc), giá bán và thông tin giỏ hàng.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="language-note reveal">
+          <div class="language-note__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 8l6 6"></path>
+              <path d="M4 14l6-6 2-3"></path>
+              <path d="M2 5h12"></path>
+              <path d="M7 2h1"></path>
+              <path d="M22 22l-5-10-5 10"></path>
+              <path d="M14 18h6"></path>
+            </svg>
+          </div>
+          <div>
+            <strong data-i18n="skills.englishTitle">Ngoại ngữ: Tiếng Anh cơ bản</strong>
+            <p data-i18n="skills.englishDesc">Có thể đọc hiểu thuật ngữ chuyên ngành và tài liệu kỹ thuật cơ bản trong quá trình học tập và lập trình.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">04 · Kết nối</span>
+          <h2 id="contact-title" class="section-title" data-i18n="contact.title">Thông tin liên hệ</h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            Sẵn sàng trao đổi về cơ hội thực tập CNTT hoặc các dự án học thuật. Địa chỉ email và GitHub có thể cấu hình trực tiếp tại tệp js/config.js.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <h3 class="contact-card__label" data-i18n="contact.emailLabel">Email</h3>
+            <div id="contact-email-slot" class="contact-card__slot">
+              <p class="contact-placeholder" data-i18n="contact.notConfigured">Chưa cập nhật — điền tại js/config.js</p>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </div>
+            <h3 class="contact-card__label">GitHub</h3>
+            <div id="contact-github-slot" class="contact-card__slot">
+              <p class="contact-placeholder" data-i18n="contact.notConfigured">Chưa cập nhật — điền tại js/config.js</p>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="contact-card__label" data-i18n="contact.locationLabel">Khu vực &amp; Trạng thái</h3>
+            <div class="contact-card__slot">
+              <p class="contact-value" data-i18n="contact.locationValue">Đồng Nai, Việt Nam</p>
+              <p class="contact-subvalue" data-i18n="contact.availabilityValue">Tìm kiếm cơ hội thực tập CNTT</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-brand">Nguyễn Nhật Bảo Lâm (Bao Lam)</p>
+        <p class="footer-note" data-i18n="footer.note">Sinh viên năm 2, Khoa CNTT — Đại học Lạc Hồng, Đồng Nai.</p>
+      </div>
+      <div class="footer-right">
+        <a
+          href="#"
+          id="standalone-footer-link"
+          class="footer-link is-hidden"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="embed.openStandaloneFull"
+        >
+          Mở website độc lập trong tab mới
+        </a>
+        <a href="#home" class="footer-top-link" data-i18n="footer.backToTop">Về đầu trang ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-project-title"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="modal-category" id="modal-project-category"></span>
+          <h2 class="modal-title" id="modal-project-title"></h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close-btn"
+          data-i18n-attr="aria-label:modal.closeAria"
+          aria-label="Đóng cửa sổ chi tiết"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-media-stage">
+          <div class="modal-media-viewport" id="modal-media-viewport"></div>
+          <div class="modal-media-tabs" id="modal-media-tabs" role="tablist" aria-label="Tài liệu minh chứng dự án"></div>
+          <p class="modal-media-caption" id="modal-media-caption"></p>
+        </div>
+
+        <div class="modal-details">
+          <ul class="tech-tags modal-tech-tags" id="modal-tech-tags"></ul>
+
+          <div class="modal-block">
+            <h3 class="modal-block__title" data-i18n="modal.overviewHeading">Tổng quan dự án</h3>
+            <p class="modal-block__text" id="modal-overview"></p>
+          </div>
+
+          <div class="modal-block">
+            <h3 class="modal-block__title" id="modal-mechanism-heading"></h3>
+            <p class="modal-block__text" id="modal-mechanism"></p>
+          </div>
+
+          <div class="modal-block">
+            <h3 class="modal-block__title" data-i18n="modal.processHeading">Quá trình thực hiện</h3>
+            <ul class="modal-list" id="modal-process"></ul>
+          </div>
+
+          <div class="modal-block modal-block--verified">
+            <h3 class="modal-block__title" data-i18n="modal.verifiedHeading">Nội dung minh chứng thực tế</h3>
+            <ul class="modal-list" id="modal-verified"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
